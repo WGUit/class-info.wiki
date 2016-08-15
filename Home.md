@@ -3,6 +3,31 @@
 * tips/tricks/study guides
 * alternative resources
 
-##Classes
-* [c191](c191)
+##General IT
+* [c393]() - A+ exam 1
+* [c394]() - A+ exam 2
+* [c191](c191) - Operating Systems for Programmers
 
+##Networking
+* [c172]() - Networking Foundations
+* [c480]() - Network+
+* [c178]() - Security+
+
+##Programming
+* [c173]() - Programming Foundations (Python)
+* [c169]() - Programming Application (Java)
+* [c189]() - Data Structures
+* [c482]() - Java OCA
+* [c195]() - Java OCP
+* [c196]() - Mobile Application Dev (Android)
+
+##Business
+* [c483]() - Principles of Management
+* [c484]() - Organizational Behavior
+* [c179]() - Management Information Systems
+* [c176]() - Project+
+
+##Data
+* [c175]() - Data Foundations
+* [c170]() - Data Applications
+* [c192]() - Data for Programmers
