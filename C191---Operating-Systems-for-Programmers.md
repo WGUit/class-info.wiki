@@ -1,4 +1,3 @@
-#C191 - Operating Systems for Programmers
 ### Majors: Software Dev
 
 * This class has a reputation as a difficult class, but the material provides a broad overview of operating system design.
