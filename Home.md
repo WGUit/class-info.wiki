@@ -4,9 +4,9 @@
 * alternative resources
 
 ##General IT
-* [c393]() - A+ exam 1
+* [c393](C393---IT-Foundations) - A+ exam 1
 * [c394]() - A+ exam 2
-* [c191](c191) - Operating Systems for Programmers
+* [c191](C191---Operating-Systems-for-Programmers) - Operating Systems for Programmers
 
 ##Networking
 * [c172]() - Networking Foundations
