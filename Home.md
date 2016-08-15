@@ -4,5 +4,5 @@
 * alternative resources
 
 ##Classes
-* [c191](/c191)
+* [c191](c191)
 
