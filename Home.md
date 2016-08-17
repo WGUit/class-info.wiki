@@ -28,6 +28,6 @@
 * [c176]() - Project+
 
 ##Data
-* [c175]() - Data Foundations
-* [c170]() - Data Applications
-* [c192]() - Data for Programmers
+* [c175]() - Data Management - Foundations
+* [c170]() - Data Management - Applications
+* [c192](C192---Data-Management-for-Programmers) - Data Management for Programmers
